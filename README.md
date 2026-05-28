@@ -1,12 +1,4 @@
 # Nexygen Carbon Emissions Forecasting  
-
-![Python](https://img.shields.io/badge/Python-3.10-blue)  
-![Time Series](https://img.shields.io/badge/Time%20Series-SARIMAX%20%7C%20ARIMA-orange)  
-![API](https://img.shields.io/badge/API-FastAPI-green)  
-![Status](https://img.shields.io/badge/Status-Completed-success)  
-
----
-
 ## Overview  
 
 This project develops a carbon emissions forecasting system for Nexygen Energy Ltd., an energy provider with a strong focus on sustainability and data-driven decision-making.  
@@ -18,6 +10,13 @@ To address this, the project builds a time series forecasting framework for pred
 The solution combines statistical modeling with an API layer, enabling scalable and reusable forecasts that support operational planning, sustainability reporting, and long-term strategic decisions.  
 
 ---
+![Python](https://img.shields.io/badge/Python-3.10-blue)  
+![Time Series](https://img.shields.io/badge/Time%20Series-SARIMAX%20%7C%20ARIMA-orange)  
+![API](https://img.shields.io/badge/API-FastAPI-green)  
+![Status](https://img.shields.io/badge/Status-Completed-success)  
+
+---
+
 
 ## Problem Statement  
 
